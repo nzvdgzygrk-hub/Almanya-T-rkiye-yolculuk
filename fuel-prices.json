@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T07:12:07.602416+00:00",
+  "updated_at": "2026-12-11T03:42:58.982849+00:00",
   "source": "EU: European Commission Weekly Oil Bulletin. Turkey: optional TURKEY_FUEL_API_URL.",
   "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
   "status": "updated",
@@ -9,36 +9,36 @@
     {
       "code": "DE",
       "country": "Deutschland",
-      "diesel_eur": 2.105,
-      "gasoline95_eur": 1.927,
+      "diesel_eur": 2.101,
+      "gasoline95_eur": 1.933,
       "source": "European Commission Weekly Oil Bulletin"
     },
     {
       "code": "AT",
       "country": "Österreich",
-      "diesel_eur": 1.901,
-      "gasoline95_eur": 1.531,
+      "diesel_eur": 1.991,
+      "gasoline95_eur": 1.649,
       "source": "European Commission Weekly Oil Bulletin"
     },
     {
       "code": "HU",
       "country": "Ungarn",
-      "diesel_eur": 1.85,
-      "gasoline95_eur": 1.544,
+      "diesel_eur": 1.847,
+      "gasoline95_eur": 1.567,
       "source": "European Commission Weekly Oil Bulletin"
     },
     {
       "code": "RO",
       "country": "Rumänien",
-      "diesel_eur": 1.927,
-      "gasoline95_eur": 1.674,
+      "diesel_eur": 1.912,
+      "gasoline95_eur": 1.672,
       "source": "European Commission Weekly Oil Bulletin"
     },
     {
       "code": "BG",
       "country": "Bulgarien",
-      "diesel_eur": 1.815,
-      "gasoline95_eur": 1.589,
+      "diesel_eur": 1.758,
+      "gasoline95_eur": 1.427,
       "source": "European Commission Weekly Oil Bulletin"
     },
     {
